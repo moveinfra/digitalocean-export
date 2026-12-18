@@ -1,0 +1,50 @@
+{
+  "name": "digitalocean-export",
+  "version": "0.1.0",
+  "description": "Read-only export of a DigitalOcean App Platform app: readable inventory of components, databases, domains and variables, a docker-compose draft for moving it to another host, and Terraform with import blocks. CLI and MCP server.",
+  "scripts": {
+    "test": "node test/run.mjs && node test/mcp-smoke.mjs"
+  },
+  "keywords": [
+    "digitalocean",
+    "app-platform",
+    "migration",
+    "docker-compose",
+    "terraform",
+    "inventory",
+    "mcp",
+    "mcp-server",
+    "model-context-protocol",
+    "paas",
+    "eu-cloud"
+  ],
+  "author": "MoveInfra (https://moveinfra.eu)",
+  "license": "Apache-2.0",
+  "type": "module",
+  "dependencies": {
+    "paas-export-core": "github:moveinfra/paas-export-core#v0.1.0"
+  },
+  "bin": {
+    "digitalocean-export": "cli.mjs",
+    "digitalocean-export-mcp": "mcp.mjs"
+  },
+  "files": [
+    "lib.mjs",
+    "cli.mjs",
+    "mcp.mjs",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=20"
+  },
+  "mcpName": "io.github.moveinfra/digitalocean-export",
+  "homepage": "https://github.com/moveinfra/digitalocean-export#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/moveinfra/digitalocean-export.git"
+  },
+  "bugs": {
+    "url": "https://github.com/moveinfra/digitalocean-export/issues"
+  }
+}

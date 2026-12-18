@@ -1,0 +1,36 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.moveinfra/digitalocean-export",
+  "title": "DigitalOcean App Platform Export",
+  "description": "Read-only DigitalOcean App Platform inventory, compose draft and Terraform to move it elsewhere.",
+  "repository": {
+    "url": "https://github.com/moveinfra/digitalocean-export",
+    "source": "github"
+  },
+  "websiteUrl": "https://github.com/moveinfra/digitalocean-export",
+  "version": "0.1.0",
+  "packages": [
+    {
+      "registryType": "npm",
+      "identifier": "digitalocean-export",
+      "version": "0.1.0",
+      "transport": {
+        "type": "stdio"
+      },
+      "packageArguments": [
+        {
+          "type": "positional",
+          "value": "mcp"
+        }
+      ],
+      "environmentVariables": [
+        {
+          "name": "DIGITALOCEAN_TOKEN",
+          "description": "DigitalOcean personal access token with read scope (cloud.digitalocean.com/account/api/tokens).",
+          "isRequired": true,
+          "isSecret": true
+        }
+      ]
+    }
+  ]
+}
